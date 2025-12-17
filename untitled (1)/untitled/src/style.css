@@ -1,0 +1,179 @@
+css
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinea al principio para no centrar todo verticalmente */
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 700px;
+    margin-top: 20px; /* Espacio desde la parte superior */
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+.input-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-section input[type="text"],
+.input-section input[type="date"],
+.input-section select {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    flex: 1; /* Permite que los elementos crezcan */
+    min-width: 150px; /* Ancho mínimo para que no se compriman demasiado */
+}
+
+.input-section button {
+    padding: 12px 25px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.input-section button:hover {
+    background-color: #2980b9;
+}
+
+.task-list-section h2, .calendar-section h2, .notes-section h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+    text-align: left;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+#taskList li {
+    background-color: #ecf0f1;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #3498db;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+#taskList li .task-info {
+    flex-grow: 1;
+    margin-right: 10px;
+}
+
+#taskList li .task-info strong {
+    display: block;
+    color: #2c3e50;
+    font-size: 1.1em;
+}
+
+#taskList li .task-info span {
+    font-size: 0.9em;
+    color: #7f8c8d;
+}
+
+#taskList li .delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+#taskList li .delete-btn:hover {
+    background-color: #c0392b;
+}
+
+.calendar-section {
+    margin-top: 30px;
+}
+
+#weeklyCalendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #eee;
+}
+
+#weeklyCalendar div {
+    background-color: #fff;
+    padding: 10px;
+    text-align: center;
+    border-radius: 3px;
+    font-size: 0.9em;
+    border: 1px solid #e0e0e0;
+}
+
+#weeklyCalendar div.header {
+    font-weight: bold;
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.notes-section {
+    margin-top: 30px;
+}
+
+.notes-section textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    resize: vertical; /* Permite redimensionar verticalmente */
+    box-sizing: border-box; /* Asegura que padding y border no afecten el ancho total */
+}
+
+/* Estilos para recordatorios y alarmas (simulados) */
+.task-item.has-reminder {
+    border-left-color: #f39c12; /* Naranja para recordatorios */
+}
+
+.task-item.has-alarm {
+    border-left-color: #9b59b6; /* Morado para alarmas */
+}

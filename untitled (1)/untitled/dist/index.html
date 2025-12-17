@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizador Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Organizador Escolar</h1>
+        <p>¡No olvides tus tareas y recordatorios importantes!</p>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Escribe tu tarea...">
+            <input type="date" id="dueDateInput">
+            <select id="subjectSelect">
+                <option value="General">Materia</option>
+                <!-- Las materias se pueden añadir aquí o dinámicamente con JS -->
+                <option value="Matemáticas">Matemáticas</option>
+                <option value="Lenguaje">Lenguaje</option>
+                <option value="Ciencias">Ciencias</option>
+                <option value="Historia">Historia</option>
+                <option value="Inglés">Inglés</option>
+            </select>
+            <button id="addTaskBtn">Agregar Tarea</button>
+        </div>
+
+        <div class="task-list-section">
+            <h2>Mis Tareas</h2>
+            <ul id="taskList">
+                <!-- Las tareas se añadirán aquí -->
+            </ul>
+        </div>
+
+        <div class="calendar-section">
+            <h2>Calendario Semanal</h2>
+            <div id="weeklyCalendar">
+                <!-- Simulación de calendario -->
+            </div>
+        </div>
+
+        <div class="notes-section">
+            <h2>Notas Rápidas</h2>
+            <textarea id="notesInput" placeholder="Añade notas rápidas aquí..."></textarea>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
